@@ -8,8 +8,8 @@ Go to the [**Releases Page**](https://github.com/Readerrss/Release/releases) to 
 
 | App Name | Platform | File Type | Download |
 | :--- | :--- | :--- | :--- |
-| **Personal Ledger** | Windows | `.exe` | [Latest Release](https://github.com/Readerrss/Release/releases/latest) |
-| **App Name (Android)** | Android | `.apk` | [Latest Release](https://github.com/Readerrss/Release/releases/latest) |
+| **Personal Ledger** | Windows | `.exe` | [Latest Release](https://github.com/Readerrss/Release/releases/download/Release/Personal.Ledger.apk) |
+| **App Name (Android)** | Android | `.apk` | [Latest Release](https://github.com/Readerrss/Release/releases/download/Release/Personal.Ledger.exe) |
 
 ---
 
